@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-labelledby="title desc">
+<title id="title">jloydi — Omnitrix Interface</title>
+<desc id="desc">An animated green hourglass dial on a dark circuit board.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b14"/><stop offset="1" stop-color="#060a08"/></linearGradient>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#526457"/><stop offset=".5" stop-color="#233027"/><stop offset="1" stop-color="#101713"/></linearGradient>
+  <linearGradient id="charge" x2=".8" y2="1"><stop stop-color="#e9ffac"/><stop offset=".45" stop-color="#a5ff39"/><stop offset="1" stop-color="#41b908"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#6ce52f" stop-opacity=".32"/><stop offset="1" stop-color="#6ce52f" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#23352a" stroke-opacity=".55"/></pattern>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<style>
+  .orbit { transform-origin: 718px 203px; animation: orbit 25s linear infinite }
+  .pulse { animation: pulse 4s ease-in-out infinite }
+  @keyframes orbit { to { transform: rotate(360deg) } }
+  @keyframes pulse { 50% { opacity: .38 } }
+  @media (prefers-reduced-motion: reduce) { .orbit, .pulse { animation: none } }
+</style>
+<rect x="1" y="1" width="958" height="400" rx="19" fill="url(#bg)" stroke="#344d3c"/>
+<path d="M20 51H940V350H20Z" fill="url(#grid)"/>
+<path d="M25 51H935M25 350H935" stroke="#344d3c"/>
+<g fill="#a6bcac" font-family="Consolas, monospace" font-size="13" letter-spacing="2">
+  <text x="49" y="33" fill="#bdff79">OMNITRIX INTERFACE</text>
+  <circle cx="838" cy="29" r="4" fill="#a5ff39" class="pulse"/><text x="852" y="33">ONLINE</text>
+  <text x="49" y="379">GITHUB / PROFILE</text><text x="911" y="379" text-anchor="end">DESIGN PREVIEW</text>
+</g>
+<circle cx="718" cy="203" r="192" fill="url(#halo)" class="pulse"/>
+<g fill="none" stroke="#42694d">
+  <path d="M528 129h31l24 24h28m-93 112h44l28-28h25m211-105h30l31-31h27m-82 155h25l32 32h26"/>
+  <circle cx="528" cy="129" r="3"/><circle cx="518" cy="265" r="3"/><circle cx="914" cy="101" r="3"/><circle cx="915" cy="288" r="3"/>
+  <circle cx="718" cy="203" r="139" stroke-dasharray="2 7"/>
+  <circle class="orbit" cx="718" cy="203" r="146" stroke="#a2ff57" stroke-width="2" stroke-dasharray="58 171"/>
+</g>
+<path d="M675 82h86l-4 34h-78zM679 289h78l4 35h-86z" fill="url(#metal)" stroke="#53695b"/>
+<path d="M598 169h246l11 16v35l-11 16H598l-13-16v-35z" fill="url(#metal)" stroke="#53695b"/>
+<circle cx="718" cy="203" r="110" fill="#111913" stroke="#64796b" stroke-width="2"/>
+<circle cx="718" cy="203" r="99" fill="url(#metal)" stroke="#080e0a" stroke-width="5"/>
+<g fill="#b3ff68">
+  <path id="marker" d="M712 110h12l4 5-4 6h-12l-4-6z"/>
+  <use href="#marker" transform="rotate(90 718 203)"/><use href="#marker" transform="rotate(180 718 203)"/><use href="#marker" transform="rotate(270 718 203)"/>
+</g>
+<circle cx="718" cy="203" r="76" fill="#0a140d" stroke="#7ee747" stroke-width="2"/>
+<circle cx="718" cy="203" r="69" fill="#0d2313" stroke="#355b35"/>
+<path id="hourglass" d="M663 169Q718 121 773 169L738 203l35 34q-55 48-110 0l35-34z" fill="url(#charge)"/>
+<use href="#hourglass" filter="url(#glow)" opacity=".65" class="pulse"/>
+<g font-family="Consolas, monospace">
+  <text x="49" y="139" font-size="15" letter-spacing="3" fill="#bcff77">OPERATOR PROFILE</text>
+  <text x="45" y="209" font-size="76" font-weight="bold" letter-spacing="-4" fill="#f2fff2">jloydi</text>
+  <text x="50" y="248" font-size="20" fill="#bed2c3">Software projects &amp; experiments</text>
+  <path d="M50 283h132l9 9h258" fill="none" stroke="#42694d"/>
+  <path d="M50 283h64" stroke="#a5ff39" stroke-width="2"/>
+</g>
+</svg>
