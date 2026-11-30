@@ -1,13 +1,17 @@
 <p align="center">
-  <img src="assets/omnitrix-banner.svg" width="960" alt="jloydi — Omnitrix. A green hourglass dial on a dark circuit board.">
+  <img src="assets/operator-profile.svg" width="960" alt="jloydi — Jay Loyd Olivar. Omnitrix operator profile.">
 </p>
 
 <p align="center">
-  <a href="#operator-log">About</a> · <a href="#project-archive">Projects</a> · <a href="#toolkit">Toolkit</a>
+  <a href="#operator-log">About</a> · <a href="#projects">Projects</a> · <a href="#toolkit">Toolkit</a>
 </p>
 
 ## Operator log
 
-## Project archive
+## Projects
+
+<p align="center">
+  <a href="https://github.com/jloydi/DFCapital"><img src="assets/projects-panel.svg" width="960" alt="Projects. Warning: aliens are coming! Select transformation: DFCapital. Open private GitHub repository."></a>
+</p>
 
 ## Toolkit
