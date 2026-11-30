@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-labelledby="title desc">
-<title id="title">jloydi — Omnitrix Interface</title>
+<title id="title">jloydi — Omnitrix</title>
 <desc id="desc">An animated green hourglass dial on a dark circuit board.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b14"/><stop offset="1" stop-color="#060a08"/></linearGradient>
@@ -20,9 +20,9 @@
 <path d="M20 51H940V350H20Z" fill="url(#grid)"/>
 <path d="M25 51H935M25 350H935" stroke="#344d3c"/>
 <g fill="#a6bcac" font-family="Consolas, monospace" font-size="13" letter-spacing="2">
-  <text x="49" y="33" fill="#bdff79">OMNITRIX INTERFACE</text>
+  <text x="49" y="33" fill="#bdff79">OMNITRIX</text>
   <circle cx="838" cy="29" r="4" fill="#a5ff39" class="pulse"/><text x="852" y="33">ONLINE</text>
-  <text x="49" y="379">GITHUB / PROFILE</text><text x="911" y="379" text-anchor="end">DESIGN PREVIEW</text>
+  <text x="49" y="379">GITHUB / PROFILE</text>
 </g>
 <circle cx="718" cy="203" r="192" fill="url(#halo)" class="pulse"/>
 <g fill="none" stroke="#42694d">

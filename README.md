@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/omnitrix.svg" width="960" alt="jloydi — Omnitrix Interface. A green hourglass dial on a dark circuit board.">
+  <img src="assets/omnitrix.svg" width="960" alt="jloydi — Omnitrix. A green hourglass dial on a dark circuit board.">
 </p>
 
 <p align="center">
